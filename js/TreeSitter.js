@@ -1,5 +1,5 @@
 
-const LIBPATH='../lib/TreeSitter/'
+const LIBPATH='./lib/TreeSitter/'
 //const LIBPATH='/sf/SCAST/lib/TreeSitter/'
 globalThis.TreeSitter=(function(){
     var Code='';
