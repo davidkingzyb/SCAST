@@ -380,12 +380,12 @@ var D3M = (function () {
         var colorin = "#00f"
         var colorout = "#f00"
         var colornone = "#ccc"
-        var _d = [
-            { name: 'm.a', imports: ['m.b', 'm.c'] },
-            { name: 'm.b', imports: ['m.c'] },
-            { name: 'm.c', imports: ['m.a'] },
-        ]
-        var data
+        var data;
+        // hierarchy([
+        //     { name: 'm.a', imports: ['m.b', 'm.c'] },
+        //     { name: 'm.b', imports: ['m.c'] },
+        //     { name: 'm.c', imports: ['m.a'] },
+        // ])
         if(d){
             data=hierarchy(_D3Tree2Network(d))
         }

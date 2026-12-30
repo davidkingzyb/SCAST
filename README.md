@@ -8,7 +8,7 @@
 
 English/[中文](./README.zh.md)
 
-[🔱SCAST](https://davidkingzyb.github.io/scast/SCAST.html) is a programmatic tool that converts code into UML diagrams and flowcharts.
+[🔱SCAST](https://davidkingzyb.github.io/SCAST/SCAST.html) is a programmatic tool that converts code into UML diagrams and flowcharts.
 
 [📽️watch video](https://youtu.be/KYbGcD38gqM)  
 [📽️Tutorial](https://youtu.be/sYqRW7zem8s)  
@@ -25,7 +25,7 @@ support language
 
 The underlying principle involves leveraging a parser to parse the code into an Abstract Syntax Tree (AST), followed by static analysis, and finally utilizing [Mermaid](https://github.com/mermaid-js/mermaid-live-editor) and [D3](https://github.com/d3/d3) for visualization.
 
-You can try it [online](https://davidkingzyb.github.io/scast/SCAST.html) or just download this repo and open SCAST.html with browser.  
+You can try it [online](https://davidkingzyb.github.io/SCAST/SCAST.html) or just download this repo and open SCAST.html with browser.  
 For Developers it can be deployed on servers using `npm run server`. Or use it as **MCP** server integrate it into your AI client.
 
 ![scast_uml](https://github.com/user-attachments/assets/0185738e-0815-4c92-8770-e9ff2b0da1d5)

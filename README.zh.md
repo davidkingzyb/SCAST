@@ -8,7 +8,7 @@
 
 ![](https://davidkingzyb.github.io/blogmd/blogImg/scastbanner.png)
 
-[🔱SCAST](https://davidkingzyb.github.io/scast/SCAST.html) 可以将输入的代码转换为UML图和流程图，可用作整理流程架构，输出文档图表。
+[🔱SCAST](https://davidkingzyb.github.io/SCAST/SCAST.html) 可以将输入的代码转换为UML图和流程图，可用作整理流程架构，输出文档图表。
 
 [📺视频](https://www.bilibili.com/video/BV1QK2QYXEPW)  
 [📺教程](https://www.bilibili.com/video/BV1EZNBejEfR)  
@@ -25,7 +25,7 @@
 
 原理是将输入代码整理为AST树并对其进行静态分析，最后输出使用[Mermaid](https://github.com/mermaid-js/mermaid-live-editor) 和 [D3](https://github.com/d3/d3) 输出可视化图表.
 
-可以使用在线版本 [online](https://davidkingzyb.github.io/scast/SCAST.html) 或者下载源码双击**SCAST.html**文件在浏览器中使用.  
+可以使用在线版本 [online](https://davidkingzyb.github.io/SCAST/SCAST.html) 或者下载源码双击**SCAST.html**文件在浏览器中使用.  
 对于开发者可使用 `npm run server` 将它部署在服务器中. 或者作为 **MCP** server 使用将它集成到你的 AI 客户端中.
 
 ![scast_uml](https://github.com/user-attachments/assets/0185738e-0815-4c92-8770-e9ff2b0da1d5)
